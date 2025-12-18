@@ -1,0 +1,15 @@
+C:\Users\blued\source\repos\Dark Domain\Dark Domain\bin\Debug\net10.0\Dark Domain.exe
+C:\Users\blued\source\repos\Dark Domain\Dark Domain\bin\Debug\net10.0\Dark Domain.deps.json
+C:\Users\blued\source\repos\Dark Domain\Dark Domain\bin\Debug\net10.0\Dark Domain.runtimeconfig.json
+C:\Users\blued\source\repos\Dark Domain\Dark Domain\bin\Debug\net10.0\Dark Domain.dll
+C:\Users\blued\source\repos\Dark Domain\Dark Domain\bin\Debug\net10.0\Dark Domain.pdb
+C:\Users\blued\source\repos\Dark Domain\Dark Domain\obj\Debug\net10.0\Dark Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\blued\source\repos\Dark Domain\Dark Domain\obj\Debug\net10.0\Dark Domain.AssemblyInfoInputs.cache
+C:\Users\blued\source\repos\Dark Domain\Dark Domain\obj\Debug\net10.0\Dark Domain.AssemblyInfo.cs
+C:\Users\blued\source\repos\Dark Domain\Dark Domain\obj\Debug\net10.0\Dark Domain.csproj.CoreCompileInputs.cache
+C:\Users\blued\source\repos\Dark Domain\Dark Domain\obj\Debug\net10.0\Dark Domain.dll
+C:\Users\blued\source\repos\Dark Domain\Dark Domain\obj\Debug\net10.0\refint\Dark Domain.dll
+C:\Users\blued\source\repos\Dark Domain\Dark Domain\obj\Debug\net10.0\Dark Domain.pdb
+C:\Users\blued\source\repos\Dark Domain\Dark Domain\obj\Debug\net10.0\Dark Domain.genruntimeconfig.cache
+C:\Users\blued\source\repos\Dark Domain\Dark Domain\obj\Debug\net10.0\ref\Dark Domain.dll
+C:\Users\blued\source\repos\Dark Domain\Dark Domain\bin\Debug\net10.0\events.json

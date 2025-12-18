@@ -1,0 +1,317 @@
+[
+  {
+    "Name": "Dragon Raid",
+    "Chance": 0.06,
+    "Message": "A wayward dragon scorches your realm!",
+    "Effects": [
+      {
+        "Resource": "grain",
+        "AmountMin": -150,
+        "AmountMax": -300
+      },
+      {
+        "Resource": "population",
+        "AmountMin": -5,
+        "AmountMax": -15
+      },
+      {
+        "Resource": "soldiers",
+        "AmountMin": -2,
+        "AmountMax": -5
+      }
+    ],
+    "Priority": 10
+  },
+  {
+    "Name": "Dark Gods' Boon",
+    "Chance": 0.05,
+    "Message": "The Dark Gods are in an unusually good mood, and bestow a boon upon you as a reward for your fealty.",
+    "Effects": [
+      {
+        "Resource": "grain",
+        "AmountMin": 80,
+        "AmountMax": 220
+      },
+      {
+        "Resource": "mana",
+        "AmountMin": 5,
+        "AmountMax": 25
+      }
+    ]
+  },
+  {
+    "Name": "Locusts",
+    "Chance": 0.08,
+    "Message": "Giant locusts devour part of the year's crops.",
+    "Effects": [
+      {
+        "Resource": "grain",
+        "AmountMin": -50,
+        "AmountMax": -150
+      }
+    ]
+  },
+  {
+    "Name": "Slave Uprising",
+    "Chance": 0.03,
+    "Message": "Slaves rise up against your malevolent rule!",
+    "Conditions": [
+      {
+        "Resource": "slaves",
+        "GreaterThan": 40
+      }
+    ],
+    "Effects": [
+      {
+        "Resource": "slaves",
+        "AmountMin": -10,
+        "AmountMax": -25
+      },
+      {
+        "Resource": "soldiers",
+        "AmountMin": -2,
+        "AmountMax": -6
+      },
+      {
+        "Resource": "population",
+        "AmountMin": -1,
+        "AmountMax": -5
+      }
+    ],
+    "Priority": 8
+  },
+  {
+    "Name": "Mana Storm",
+    "Chance": 0.07,
+    "Message": "A wild mana storm crackles across the realm.",
+    "Effects": [
+      {
+        "Resource": "mana",
+        "AmountMin": 20,
+        "AmountMax": 60
+      }
+    ]
+  },
+  {
+    "Name": "Crystal Vein",
+    "Chance": 0.02,
+    "Message": "Your slaves discover a vein of rare crystals!",
+    "Effects": [
+      {
+        "Resource": "crystals",
+        "AmountMin": 1,
+        "AmountMax": 3
+      },
+      {
+        "Resource": "mana",
+        "AmountMin": 5,
+        "AmountMax": 15
+      }
+    ]
+  },
+  {
+    "Name": "Heroic Raid",
+    "Chance": 0.08,
+    "Message": "Heroes raided deep into the Dark Domain, torching your granaries and killing your soldiers.",
+    "Effects": [
+      {
+        "Resource": "grain",
+        "AmountMin": -60,
+        "AmountMax": -180
+      },
+      {
+        "Resource": "soldiers",
+        "AmountMin": -1,
+        "AmountMax": -3
+      }
+    ]
+  },
+  {
+    "Name": "Good Year",
+    "Chance": 0.10,
+    "Message": "The harvest is unusually generous this year.",
+    "Effects": [
+      {
+        "Resource": "grain",
+        "AmountMin": 100,
+        "AmountMax": 400
+      }
+    ]
+  },
+  {
+    "Name": "Plague",
+    "Chance": 0.03,
+    "Message": "A terrible pox sweeps through the slave pens and blood pits.",
+    "Effects": [
+      {
+        "Resource": "population",
+        "AmountMin": -5,
+        "AmountMax": -25
+      }
+    ]
+  },
+
+  {
+    "Name": "Ranger Ambush",
+    "Chance": 0.07,
+    "Message": "Rangers pillage your outlying farms, slaying your guards!",
+    "Effects": [
+      {
+        "Resource": "grain",
+        "AmountMin": -40,
+        "AmountMax": -100
+      },
+      {
+        "Resource": "soldiers",
+        "AmountMin": -3,
+        "AmountMax": -6
+      }
+    ]
+  },
+  {
+    "Name": "Dark God's Festival'",
+    "Chance": 0.06,
+    "Message": "A festival to your otherwordly patron emboldens your servants!",
+    "Effects": [
+      {
+        "Resource": "population",
+        "AmountMin": 2,
+        "AmountMax": 6
+      },
+      {
+        "Resource": "grain",
+        "AmountMin": 50,
+        "AmountMax": 120
+      }
+    ]
+  },
+  {
+    "Name": "Magical Plague",
+    "Chance": 0.04,
+    "Message": "A strange arcane disease weakens several slaves.",
+    "Effects": [
+      {
+        "Resource": "slaves",
+        "AmountMin": -5,
+        "AmountMax": -15
+      },
+      {
+        "Resource": "mana",
+        "AmountMin": -5,
+        "AmountMax": -10
+      }
+    ]
+  },
+  {
+    "Name": "Wizard’s Boon",
+    "Chance": 0.03,
+    "Message": "A wandering wizard helps you enchant your fields in exchange for mana.",
+    "Effects": [
+      {
+        "Resource": "grain",
+        "AmountMin": 70,
+        "AmountMax": 150
+      },
+      {
+        "Resource": "mana",
+        "AmountMin": -10,
+        "AmountMax": -5
+      }
+    ]
+  },
+  {
+    "Name": "Earthquake",
+    "Chance": 0.02,
+    "Message": "A violent earthquake destroys part of your land! Better not dig too deeply.",
+    "Effects": [
+      {
+        "Resource": "land",
+        "AmountMin": -50,
+        "AmountMax": -120
+      },
+      {
+        "Resource": "population",
+        "AmountMin": -3,
+        "AmountMax": -8
+      }
+    ],
+    "Priority": 9
+  },
+  {
+    "Name": "Famine",
+    "Chance": 0.05,
+    "Message": "A terrible famine strikes the realm.",
+    "Effects": [
+      {
+        "Resource": "grain",
+        "AmountMin": -150,
+        "AmountMax": -250
+      },
+      {
+        "Resource": "population",
+        "AmountMin": -5,
+        "AmountMax": -10
+      }
+    ],
+    "Priority": 8
+  },
+  {
+    "Name": "Hidden Treasure",
+    "Chance": 0.03,
+    "Message": "You discover a hidden cache of crystals!",
+    "Effects": [
+      {
+        "Resource": "crystals",
+        "AmountMin": 1,
+        "AmountMax": 2
+      }
+    ]
+  },
+  {
+    "Name": "Sabotage",
+    "Chance": 0.04,
+    "Message": "Cunning rangers sabotage your grain stores.",
+    "Effects": [
+      {
+        "Resource": "grain",
+        "AmountMin": -60,
+        "AmountMax": -120
+      }
+    ]
+  },
+  {
+    "Name": "Wandering Merchant",
+    "Chance": 0.05,
+    "Message": "A silver-tongued merchant sells you useful supplies at a reasonable rate.",
+    "Effects": [
+      {
+        "Resource": "grain",
+        "AmountMin": 30,
+        "AmountMax": 80
+      },
+      {
+        "Resource": "mana",
+        "AmountMin": 5,
+        "AmountMax": 15
+      }
+    ]
+  },
+  {
+    "Name": "Wight Attack",
+    "Chance": 0.03,
+    "Message": "Sinister undead terrorise your peasants. You knew you should have been a necromancer instead.",
+    "Effects": [
+      {
+        "Resource": "population",
+        "AmountMin": -2,
+        "AmountMax": -8
+      },
+      {
+        "Resource": "mana",
+        "AmountMin": -5,
+        "AmountMax": -10
+      }
+    ],
+    "Priority": 7
+  }
+]
